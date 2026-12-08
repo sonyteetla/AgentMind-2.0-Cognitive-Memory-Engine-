@@ -1,0 +1,29 @@
+Project path -     "C:\Users\Sony\OneDrive\Desktop\AgentMind-fixed\agentmind"
+
+Command Prompt 
+
+py -3.13 -m venv .venv
+
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+copy .env.example .env
+
+
+
+Step 3 — Run automated tests
+
+.venv\Scripts\python.exe -m pytest -q
+
+
+Step 4 — Start the backend
+
+
+.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+
+
+Step 5 — Start the Frontend
+
+
+cd frontend
+npm ci
+npm run dev

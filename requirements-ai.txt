@@ -1,0 +1,2 @@
+# Optional learned local embeddings; the base app remains usable without this.
+sentence-transformers>=3.0
